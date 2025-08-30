@@ -28,7 +28,7 @@
 /**
  * Marlin release version identifier
  */
-#define SHORT_BUILD_VERSION "2.1.3 MRiscoC"
+#define SHORT_BUILD_VERSION "2.1.4 MRiscoC"
 
 /**
  * Verbose version identifier which should contain a reference to the location
@@ -37,7 +37,7 @@
 #if ENABLED(IS_DEMO)
   #define DETAILED_BUILD_VERSION SHORT_BUILD_VERSION " DEMO, NOT FOR PRODUCTION"
 #else
-  #define DETAILED_BUILD_VERSION SHORT_BUILD_VERSION " Ender3V2-422-MM, based on bugfix-2.1.x"
+  #define DETAILED_BUILD_VERSION SHORT_BUILD_VERSION " Ender3S1-F1-UBL-IS-LA-MPC-Speaker, based on bugfix-2.1.x"
 #endif
 
 /**
@@ -45,15 +45,22 @@
  * here we define this default string as the date where the latest release
  * version was tagged.
  */
-//#define STRING_DISTRIBUTION_DATE "2024-01-06"
+//#define STRING_DISTRIBUTION_DATE "2024-12-18"
 
 #define STRING_DISTRIBUTION_DATE __DATE__
 #define STRING_DISTRIBUTION_TIME __TIME__
 
 /**
+ * The protocol for communication to the host. Protocol indicates communication
+ * standards such as the use of ASCII, "echo:" and "error:" line prefixes, etc.
+ * (Other behaviors are given by the firmware version and capabilities report.)
+ */
+//#define PROTOCOL_VERSION "1.0"
+
+/**
  * Defines a generic printer name to be output to the LCD after booting Marlin.
  */
-#define MACHINE_NAME "Ender 3V2"
+#define MACHINE_NAME "Ender 3S1"
 
 /**
  * The SOURCE_CODE_URL is the location where users will find the Marlin Source
@@ -75,8 +82,8 @@
 #define WEBSITE_URL "github.com/mriscoc/Ender3V2S1/wiki"
 
 /**
- * Set the vendor info the serial USB interface, if changable
- * Currently only supported by DUE platform
+ * Set the vendor info the serial USB interface, if changeable.
+ * Currently only supported by DUE platform.
  */
 //#define USB_DEVICE_VENDOR_ID           0x0000
 //#define USB_DEVICE_PRODUCT_ID          0x0000
